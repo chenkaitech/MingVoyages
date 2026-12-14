@@ -12,6 +12,10 @@
     document.querySelectorAll('[data-lang]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
     });
+    document.querySelectorAll('img[data-en-src][data-zh-src]').forEach(image => {
+      const next = image.getAttribute(`data-${lang}-src`);
+      if (image.getAttribute('src') !== next) image.setAttribute('src', next);
+    });
   }
   document.querySelectorAll('[data-lang]').forEach(button => {
     button.addEventListener('click', () => setLanguage(button.dataset.lang));

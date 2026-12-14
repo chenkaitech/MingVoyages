@@ -49,5 +49,62 @@
       "sha256": "662a25f0ca698a4781bbd4fe2a5142776a51dc8f449fcd7bfb72899281418b92",
       "attachment": "2994CDE3-AE65-4F8C-9394-083BFE2FFAB4.png"
     }
-  ]
+  ],
+  "languages": [
+    "en",
+    "zh-Hans"
+  ],
+  "englishCapture": {
+    "method": "XCUITest, iPhone 12 Pro Max simulator, iOS 26.2",
+    "interfaceLanguage": "en",
+    "pixelEdits": "None; real localized app screens, no compositing",
+    "images": [
+      {
+        "file": "battle-en.png",
+        "size": [
+          1284,
+          2778
+        ],
+        "sha256": "441750056b53611cdaba6e3c15404c68513bff0b23f4f5f629b419519e9a3483",
+        "attachment": "DEBAA768-3C79-46B7-8977-F060ABE27A8D.png"
+      },
+      {
+        "file": "fleet-en.png",
+        "size": [
+          1284,
+          2778
+        ],
+        "sha256": "ba01fdf70a8fa02806c75a33d681bcae094fb1a5e40db68ed9b269ba88c013dc",
+        "attachment": "E84FF02B-81B4-400D-9DEB-38E21F163BF2.png"
+      },
+      {
+        "file": "harbor-en.png",
+        "size": [
+          1284,
+          2778
+        ],
+        "sha256": "a4e90b59c2136046a24d702f1484e5b8a7b78baf2336e9a1949e013759f14c2e",
+        "attachment": "58FA32E5-5DF4-47AC-B4EA-1ACE5A85C491.png"
+      },
+      {
+        "file": "route-en.png",
+        "size": [
+          1284,
+          2778
+        ],
+        "sha256": "7f254bc9dbcd2e037de0d9430ce01fd9c988f7a37ba8c832eacbc8c75f1890db",
+        "attachment": "F1F3B34C-2DEF-434D-B61F-688812796979.png"
+      },
+      {
+        "file": "shipyard-en.png",
+        "size": [
+          1284,
+          2778
+        ],
+        "sha256": "493306a68903a4fb72da1c17926e5bf126e3e8c8b51fa7fa61a7f9dc848701c4",
+        "attachment": "EF96F4E0-22BC-4436-BF4C-FD52B89035A5.png"
+      }
+    ],
+    "resultBundle": "test_sim_2026-12-14T06-11-27-974Z_pid2254_a893368f.xcresult"
+  }
 }
