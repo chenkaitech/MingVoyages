@@ -106,5 +106,71 @@
       }
     ],
     "resultBundle": "test_sim_2026-12-14T06-11-27-974Z_pid2254_a893368f.xcresult"
-  }
+  },
+  "websiteDerivatives": [
+    {
+      "source": "harbor.png",
+      "file": "harbor.webp",
+      "originalBytes": 817856,
+      "bytes": 443092,
+      "lossless": true,
+      "sha256": "5e3d05709770d10fba27138860ee07a899f264fdcbab4fc40e07ce42a0da7471"
+    },
+    {
+      "source": "harbor-en.png",
+      "file": "harbor-en.webp",
+      "originalBytes": 842791,
+      "bytes": 473226,
+      "lossless": true,
+      "sha256": "00c8f9b7685cb4401677df580db8530aca90b9e9e6013c26090787e31ab7a108"
+    },
+    {
+      "source": "shipyard.png",
+      "file": "shipyard.webp",
+      "originalBytes": 2177819,
+      "bytes": 1186386,
+      "lossless": true,
+      "sha256": "0019de05f8466dcb6e6ce70240fe61ee353343773eaf575550a49099502137ce"
+    },
+    {
+      "source": "shipyard-en.png",
+      "file": "shipyard-en.webp",
+      "originalBytes": 2078152,
+      "bytes": 1082214,
+      "lossless": true,
+      "sha256": "a0f62a40f118f912deb54440d74cc7e2ddeb2e2d27eb1050ad9663783638f4af"
+    },
+    {
+      "source": "battle.png",
+      "file": "battle.webp",
+      "originalBytes": 701825,
+      "bytes": 424680,
+      "lossless": true,
+      "sha256": "e73485dd2850aa1403096a8d9f0a20b497a13ab49aaf39cd0dac58b9fdb1d6d5"
+    },
+    {
+      "source": "battle-en.png",
+      "file": "battle-en.webp",
+      "originalBytes": 695277,
+      "bytes": 432204,
+      "lossless": true,
+      "sha256": "b2c971232075bcc991172c10eefd202f9443b60881217f21e9e1038458fb6a93"
+    },
+    {
+      "source": "route.png",
+      "file": "route.webp",
+      "originalBytes": 399711,
+      "bytes": 120306,
+      "lossless": true,
+      "sha256": "a77a909dcb55b54e02b3f99fe1017216bfcfb5affdecffc98aa600197b8ab302"
+    },
+    {
+      "source": "route-en.png",
+      "file": "route-en.webp",
+      "originalBytes": 398498,
+      "bytes": 120852,
+      "lossless": true,
+      "sha256": "b0c9f6e87342628c8b8a71ba817e5d03c3d219f7fb0e840cf72eab00941b7aff"
+    }
+  ]
 }
