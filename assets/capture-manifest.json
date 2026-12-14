@@ -1,0 +1,53 @@
+{
+  "capture": "XCUITest, iPhone 12 Pro Max simulator, iOS 26.2, 2026-12-14",
+  "interfaceLanguage": "zh-Hans",
+  "statisticsOverlay": false,
+  "pixelEdits": "None; original captures copied without resizing or compositing",
+  "images": [
+    {
+      "file": "harbor.png",
+      "size": [
+        1284,
+        2778
+      ],
+      "sha256": "c5ceab57d58df8ae2403e3406fe12bd95fe9614c4c569ed715b6902dbfed08cd",
+      "attachment": "62EC27EC-1D8F-4621-B2F4-A8CEBB02B2F0.png"
+    },
+    {
+      "file": "shipyard.png",
+      "size": [
+        1284,
+        2778
+      ],
+      "sha256": "886e6de143205a6de65411e1c44b8d4c5e9408ab79eeba902ddbafda84ebc8fa",
+      "attachment": "A6BCD2B7-168C-4FA5-88E1-8BEB9DBD2BED.png"
+    },
+    {
+      "file": "route.png",
+      "size": [
+        1284,
+        2778
+      ],
+      "sha256": "3cdfa0243931d3eaaf9d74c728b5c5d283b5457bb7017b5bc1d1cf6f480af8c8",
+      "attachment": "C0088954-E513-478F-9371-348EA97708F8.png"
+    },
+    {
+      "file": "fleet.png",
+      "size": [
+        1284,
+        2778
+      ],
+      "sha256": "6dff083b7ac2a32ff306cad2c35eae6f36c611a600fad1d5040715740ad0d596",
+      "attachment": "05F31D96-3431-4076-8184-47135AF58E75.png"
+    },
+    {
+      "file": "battle.png",
+      "size": [
+        1284,
+        2778
+      ],
+      "sha256": "662a25f0ca698a4781bbd4fe2a5142776a51dc8f449fcd7bfb72899281418b92",
+      "attachment": "2994CDE3-AE65-4F8C-9394-083BFE2FFAB4.png"
+    }
+  ]
+}
